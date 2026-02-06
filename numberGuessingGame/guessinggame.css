@@ -1,0 +1,35 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    text-align: center;
+    font-family: Helvetica;
+}
+
+#gameContainer{
+    display: inline-block;
+    margin-top: 150px;
+    padding: 50px 20px;
+    background-color: hsla(0, 71%, 46%, 0.884);
+}
+
+#myLabel{
+    display: block;
+    font-size: 3em;
+}
+
+input{
+    height: 50px;
+    font-size: 20px;
+    caret-color: hsla(0, 71%, 46%, 0.884);
+    text-align: center;
+}
+
+#run{
+    padding: 15px 10px;
+    border-radius: 20px;
+    font-size: 1em;
+}
