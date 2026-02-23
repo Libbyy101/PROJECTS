@@ -1,6 +1,6 @@
 // console.log("Hello");
-// console.log('Heyyoo');
-// console.log(`Bonjour`);
+console.log('Heyyoo');
+console.log(`Bonjour updated`);
 
 // window.alert(`This is an alert`);
 // window.alert(`I like Pizza!`);
