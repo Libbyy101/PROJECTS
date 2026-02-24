@@ -1,7 +1,7 @@
 // console.log("Hello");
 console.log('Heyyoo');
 console.log(`Bonjour updated`);
-console.log("Salut!")
+console.log("Salut!");
 // window.alert(`This is an alert`);
 // window.alert(`I like Pizza!`);
 
